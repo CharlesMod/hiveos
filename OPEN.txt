@@ -1,0 +1,28 @@
+HiveOS, alpha: how to open the installer
+
+This is an early build shared between friends. It is not yet signed with a paid Apple or Microsoft
+certificate, so your system will ask you before it opens it the first time. That is expected.
+
+macOS
+  Unzip, then double-click HiveOS. macOS says it cannot check the app. Close that message, open
+  System Settings > Privacy & Security, scroll down to "HiveOS was blocked", and press Open Anyway.
+  (On macOS 14 and older you can instead right-click the app and choose Open, then Open again.)
+
+Windows
+  Double-click hiveos-install-windows-amd64.exe. If a blue "Windows protected your PC" box appears,
+  press "More info", then "Run anyway". If Windows says Smart App Control blocked it, there is no
+  button to go on: that PC cannot run this alpha unless Smart App Control is turned off
+  (Windows Security > App & browser control), and Windows does not let it be turned on again
+  without a reset, so do not do that lightly.
+
+Linux
+  Nothing to approve. In a terminal: chmod +x hiveos-install-linux-amd64 && ./hiveos-install-linux-amd64
+  (hiveos-install-linux-arm64 on a Raspberry Pi).
+
+The window takes the whole screen. Esc gives the screen back.
+
+Google
+  The installer asks, through your phone, whether HiveOS may see your mail and calendar. Google has not
+  checked HiveOS's app yet (that comes with the beta), so for now only people on its list of testers
+  can sign in: before your first sign-in, ask the friend who sent you this to add your Google address
+  as a test user. Until then, choose "later"; nothing else needs Google.
