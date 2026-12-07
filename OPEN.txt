@@ -23,6 +23,12 @@ The window takes the whole screen. Esc gives the screen back.
 
 Google
   The installer asks, through your phone, whether HiveOS may see your mail and calendar. Google has not
-  checked HiveOS's app yet (that comes with the beta), so for now only people on its list of testers
-  can sign in: before your first sign-in, ask the friend who sent you this to add your Google address
-  as a test user. Until then, choose "later"; nothing else needs Google.
+  verified HiveOS's app yet (that comes with the beta), so Google will show a "Google hasn't verified
+  this app" warning on first sign-in: choose "Advanced", then "Go to HiveOS (unsafe)" to continue. You
+  can also choose "later" to skip Google for now; nothing else needs it.
+
+Terminal (Hermes)
+  After installing, run `hive term` in a terminal to talk to your Hive. If you have Hermes installed,
+  `hive term` automatically wires up the HiveOS plugin, Messenger skin, and local gateway (or run
+  `hive hermes setup` / `hive hermes status` anytime). Without Hermes, `hive term` opens the built-in
+  terminal directly.
