@@ -32,3 +32,8 @@ Terminal (Hermes)
   `hive term` automatically wires up the HiveOS plugin, Messenger skin, and local gateway (or run
   `hive hermes setup` / `hive hermes status` anytime). Without Hermes, `hive term` opens the built-in
   terminal directly.
+
+GPU & Games
+  HiveOS automatically yields local LLM VRAM the moment a game launches or opens the GPU, and brings
+  the mind back after the game exits. You can also trigger or inspect a yield manually with
+  `hive gpu yield` / `hive gpu yield -status` / `hive gpu yield -release`.
