@@ -158,7 +158,7 @@ An assistant with real hands shouldn't run on blind trust. HiveOS draws a hard c
       <br><br>
       <div align="left">
         <ul>
-          <li><b>End-to-end encrypted by default.</b> Memories, chats, pictures, and files are stored as ciphertext. A reboot locks everything until your phone unlocks it.</li>
+          <li><b>End-to-end encrypted by default.</b> Memories, chats, pictures, and files are stored as ciphertext. Locking a frame (or the whole Hive) stays sealed across reboots until your phone unlocks it.</li>
           <li><b>Irreversible actions wait for your fingerprint.</b> Sending an email to someone new, unlocking a door, deleting permanently, or changing trust rules pops a signed card on your phone showing the exact call — never a summary written by an AI.</li>
           <li><b>Everything else runs right away with an undo.</b> Reversible actions execute immediately and leave a receipt you can roll back with one phrase.</li>
           <li><b>Signed updates & zero-trust boundaries.</b> Every machine in your Hive proves its identity cryptographically, updates only install with your signature, and an emergency lock freezes the whole house in an instant.</li>
